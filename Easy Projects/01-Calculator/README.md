@@ -195,7 +195,7 @@ Planned improvements for this project:
 - [ ] Implement advanced mathematical operations.
 - [ ] Add trigonometric functions.
 - [ ] Implement input validation.
-- [ ] Handle mathematical exceptions.
+- [x] Handle mathematical exceptions.
 - [ ] Add calculation history.
 - [ ] Allow users to perform multiple calculations without restarting.
 - [ ] Implement expression parsing (e.g., `5 + 3 * 2`).

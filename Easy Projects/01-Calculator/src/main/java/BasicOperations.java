@@ -12,10 +12,16 @@ public class BasicOperations {
     }
 
     public static double divide(double a, double b) {
+        if(b == 0) {
+            throw new ArithmeticException("Divide by zero");
+        }
         return a / b;
     }
 
     public static double modulo(double a, double b) {
+        if(b == 0) {
+            throw new ArithmeticException("Divide by zero");
+        }
         return a % b;
     }
 }
