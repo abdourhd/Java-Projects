@@ -103,7 +103,7 @@ Beginner-friendly projects focused on Java fundamentals, basic programming logic
 
 | # | Project | Description | Concepts | Status |
 |---|---|---|---|---|
-| 01 | [Calculator](./Easy%20Projects/01-Calculator) | Basic and scientific calculator. | Methods, Switch, OOP | ⬜ |
+| 01 | [Calculator](./Easy%20Projects/01-Calculator) | Basic and scientific calculator. | Methods, Switch, OOP | 🟨 |
 | 02 | [Number Guessing Game](./Easy%20Projects/02-Number-Guessing-Game) | Guess a randomly generated number. | Random, Loops | ⬜ |
 | 03 | [Student Grade Manager](./Easy%20Projects/03-Student-Grade-Manager) | Manage student grades and calculate averages. | Arrays, Classes | ⬜ |
 | 04 | [Unit Converter](./Easy%20Projects/04-Unit-Converter) | Convert temperature, distance, weight, etc. | Methods, OOP | ⬜ |
@@ -181,6 +181,7 @@ java-projects/
 │   └── 30-AI-Powered-CV-Analyzer/
 │
 ├── README.md
+├── LICENSE
 └── .gitignore
 ```
 
