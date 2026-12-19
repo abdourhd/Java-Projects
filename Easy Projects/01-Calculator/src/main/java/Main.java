@@ -23,6 +23,6 @@ public class Main {
             System.out.println("\nError: " + e.getMessage());
         }
 
-
+        scanner.close();
     }
 }
