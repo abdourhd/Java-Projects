@@ -5,22 +5,42 @@ public class Main {
         Scanner scanner = new Scanner(System.in);
         Calculator calculator = new Calculator();
 
-        System.out.println("============================");
-        System.out.println("      JAVA CALCULATOR");
-        System.out.println("============================");
-        try{
-            System.out.print("\nEnter the first number: ");
-            double num1 = scanner.nextDouble();
-            System.out.print("Enter the operation: ");
-            String operation = scanner.next().trim();
-            System.out.print("Enter the second number: ");
-            double num2 = scanner.nextDouble();
+        System.out.println("==================================");
+        System.out.println("         JAVA CALCULATOR");
+        System.out.println("==================================");
+        while (true) {
+            System.out.println("\nEnter an operation (+, -, *, /, %)");
+            System.out.println("Enter X to quit.");
+
+            System.out.print("\nOperator: ");
+            String operation = scanner.nextLine().trim();
+
+            if (operation.equalsIgnoreCase("x")) {
+                System.out.println("\nGoodbye!");
+                break;
+            }
+
+            if (operation.length() != 1 || "+-*/%".indexOf(operation.charAt(0)) == -1) {
+                System.out.println("Invalid operator!");
+                continue;
+            }
 
             char operator = operation.charAt(0);
-            double result = calculator.calculate(num1, num2, operator);
-            System.out.print("\nResult: " + result);
-        } catch (ArithmeticException | IllegalArgumentException e) {
-            System.out.println("\nError: " + e.getMessage());
+
+            try{
+                System.out.print("\nEnter the first number: ");
+                double num1 = Double.parseDouble(scanner.nextLine().trim());
+
+                System.out.print("Enter the second number: ");
+                double num2 = Double.parseDouble(scanner.nextLine().trim());
+
+                double result = calculator.calculate(num1, num2, operator);
+
+                System.out.println("\nResult: " + result);
+            } catch (ArithmeticException | IllegalArgumentException e) {
+                System.out.println("\nError: " + e.getMessage());
+            }
+
         }
 
         scanner.close();
