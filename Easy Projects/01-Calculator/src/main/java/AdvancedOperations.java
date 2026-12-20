@@ -43,6 +43,46 @@ public class AdvancedOperations {
         return result;
     }
 
+    public static double exponential(double a) {
+        return Math.exp(a);
+    }
+
+    public static double logarithm(double a) {
+        if(a <= 0) {
+            throw new ArithmeticException("Negative logarithm!");
+        }
+        return Math.log(a);
+    }
+
+    public static double GCD(double a, double b) {
+        if(a != Double.valueOf(a).intValue() || b != Double.valueOf(b).intValue()) {
+            throw new ArithmeticException("Decimal numbers!");
+        }
+
+        if(a < 0 || b < 0) {
+            throw new ArithmeticException("Negative numbers!");
+        }
+
+        while (b != 0) {
+            double temp = b;
+            b = a % b;
+            a = temp;
+        }
+        return a;
+    }
+
+    public static double LCM(double a, double b) {
+        if(a != Double.valueOf(a).intValue() || b != Double.valueOf(b).intValue()) {
+            throw new ArithmeticException("Decimal numbers!");
+        }
+
+        if(a < 0 || b < 0) {
+            throw new ArithmeticException("Negative numbers!");
+        }
+
+        return (a * b) / GCD(a, b);
+    }
+
     public static double permutation(double a, double b) {
         if(a != Double.valueOf(a).intValue() || b != Double.valueOf(b).intValue()) {
             throw new ArithmeticException("Decimal permutation!");

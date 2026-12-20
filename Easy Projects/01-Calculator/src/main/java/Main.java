@@ -17,25 +17,27 @@ public class Main {
             String operation = scanner.nextLine().trim();
 
             if (operation.equalsIgnoreCase("z")) {
-                System.out.println("\n=== Operations ===");
+                System.out.print("\n--- Operations ---");
                 System.out.println("\nBasic:\n+: Addition\n-: Substraction\n*: Multiplication\n/: Division\n%: Modulus");
-                System.out.println("\nAdvanced:\n^: Power\n2: Square power\n3: Cubic power\nr: Square root\n!: Factorial\n|: Absolute value\nP: Permutation\nC: Combination");
+                System.out.println("\nAdvanced:\n^: Power\n2: Square power\n3: Cubic power\nr: Square root\n!: Factorial\n|: Absolute value\ne: Exponential\nl: Logarithm\nG: GCD\nL: LCM\nP: Permutation\nK: Combination");
+                System.out.println("\nTrigonometric:\ns: sine\nc: cosine\nt: tangent\nu: secant\nv: cosecant\nw: cotangent\nS: Arcsine\nC: Arccosine\nT: Arctangent\nU: Arcsecant\nV: Arccosecant\nW: Arccotangent");
+                System.out.println("------------------");
                 continue;
             }
 
             if (operation.equalsIgnoreCase("x")) {
-                System.out.println("\nGoodbye!");
+                System.out.print("\nGoodbye!");
                 break;
             }
 
-            if (operation.length() != 1 || "+-*/%^!|23rPC".indexOf(operation.charAt(0)) == -1) {
+            if (operation.length() != 1 || "+-*/%^!|23relGLPKsctuvwSCTUVW".indexOf(operation.charAt(0)) == -1) {
                 System.out.println("Invalid operator!");
                 continue;
             }
 
             char operator = operation.charAt(0);
 
-            if("!|23r".indexOf(operation.charAt(0)) != -1) {
+            if("!|23relsctuvwSCTUVW".indexOf(operation.charAt(0)) != -1) {
                 try{
                     System.out.print("\nEnter a number: ");
                     double num = Double.parseDouble(scanner.nextLine().trim());
@@ -48,7 +50,7 @@ public class Main {
                 }
             }
 
-            if("+-*/%^PC".indexOf(operation.charAt(0)) != -1) {
+            if("+-*/%^GLPK".indexOf(operation.charAt(0)) != -1) {
                 try{
                     System.out.print("\nEnter the first number: ");
                     double num1 = Double.parseDouble(scanner.nextLine().trim());

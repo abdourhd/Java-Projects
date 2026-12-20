@@ -70,6 +70,10 @@ Its main purpose is to practice Java fundamentals, improve problem-solving skill
 | Square Root | `√` | Calculates the square root. |
 | Absolute Value | `abs()` | Returns the absolute value. |
 | Factorial | `!` | Calculates the factorial of a number. |
+| Exponential | `e` | Exponential of a number. |
+| Logarithm | `ln()` | Logarithm of a number. |
+| GCD | `GCD()` | Great Common Divider of two numbers. |
+| LCM | `LCM()` | Least Common Multiple of two numbers. |
 | Permutation | `P` | Permutation of two numbers. |
 | Combination | `C` | Combination of two numbers. |
 
@@ -80,6 +84,15 @@ Its main purpose is to practice Java fundamentals, improve problem-solving skill
 | Sine | `sin(x)` | Calculates the sine. |
 | Cosine | `cos(x)` | Calculates the cosine. |
 | Tangent | `tan(x)` | Calculates the tangent. |
+| Secant | `sec(x)` | Calculates the secant. |
+| Cosecant | `csc(x)` | Calculates the cosecant. |
+| Cotangent | `cot(x)` | Calculates the cotangent. |
+| Arcsine | `arcsin(x)` | Calculates the inverse of sine. |
+| Arccosine | `arccos(x)` | Calculates the inverse of cosine. |
+| Arcctangent | `arctan(x)` | Calculates the inverse of tangent. |
+| Arcsecant | `arcsec(x)` | Calculates the inverse of secant. |
+| Arccosecant | `arccsc(x)` | Calculates the inverse of cosecant. |
+| Arccotangent | `arccot(x)` | Calculates the inverse ofs cotangent. |
 
 *Note: Operations will be implemented progressively as the project develops.*
 
@@ -110,8 +123,7 @@ Its main purpose is to practice Java fundamentals, improve problem-solving skill
 │           ├── AdvancedOperations.java
 │           └── TrigonometricOperations.java
 │
-├── README.md
-└── .gitignore
+└── README.md
 ```
 
 ### Class Responsibilities
@@ -197,8 +209,8 @@ Planned improvements for this project:
 
 - [x] Implement basic arithmetic operations.
 - [x] Implement advanced mathematical operations.
-- [ ] Add trigonometric functions.
-- [ ] Implement input validation.
+- [x] Add trigonometric functions.
+- [x] Implement input validation.
 - [x] Handle mathematical exceptions.
 - [ ] Add calculation history.
 - [x] Allow users to perform multiple calculations without restarting.
