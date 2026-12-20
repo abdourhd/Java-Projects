@@ -65,9 +65,13 @@ Its main purpose is to practice Java fundamentals, improve problem-solving skill
 | Operation | Symbol | Description |
 |---|---|---|
 | Power | `^` | Calculates the power of a number. |
+| Square | `²` | Calculates the square power of a number. |
+| Cubic | `³` | Calculates the cubic power of a number. |
 | Square Root | `√` | Calculates the square root. |
 | Absolute Value | `abs()` | Returns the absolute value. |
 | Factorial | `!` | Calculates the factorial of a number. |
+| Permutation | `P` | Permutation of two numbers. |
+| Combination | `C` | Combination of two numbers. |
 
 ### Trigonometric Operations
 
@@ -192,12 +196,12 @@ This project helps practice the following Java concepts:
 Planned improvements for this project:
 
 - [x] Implement basic arithmetic operations.
-- [ ] Implement advanced mathematical operations.
+- [x] Implement advanced mathematical operations.
 - [ ] Add trigonometric functions.
 - [ ] Implement input validation.
 - [x] Handle mathematical exceptions.
 - [ ] Add calculation history.
-- [ ] Allow users to perform multiple calculations without restarting.
+- [x] Allow users to perform multiple calculations without restarting.
 - [ ] Implement expression parsing (e.g., `5 + 3 * 2`).
 - [ ] Develop a graphical user interface using JavaFX.
 - [ ] Add unit tests using JUnit.
