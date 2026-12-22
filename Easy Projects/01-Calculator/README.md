@@ -18,7 +18,6 @@ This project is part of my [Java Projects](../../README.md) repository, where I 
 - [Technologies](#technologies)
 - [Project Structure](#project-structure)
 - [Getting Started](#getting-started)
-- [Usage](#usage)
 - [Concepts Practiced](#concepts-practiced)
 - [Future Improvements](#future-improvements)
 - [Author](#author)
@@ -45,6 +44,7 @@ Its main purpose is to practice Java fundamentals, improve problem-solving skill
 - Handle invalid operations and division by zero.
 - Display calculation results.
 - Interactive menu-based interface.
+- Store previous calculation and results
 
 ---
 
@@ -121,7 +121,8 @@ Its main purpose is to practice Java fundamentals, improve problem-solving skill
 │           ├── Calculator.java
 │           ├── BasicOperations.java
 │           ├── AdvancedOperations.java
-│           └── TrigonometricOperations.java
+│           ├── TrigonometricOperations.java
+│           └── CalculationHistory.java
 │
 └── README.md
 ```
@@ -135,6 +136,7 @@ Its main purpose is to practice Java fundamentals, improve problem-solving skill
 | `BasicOperations.java` | Implements basic arithmetic operations. |
 | `AdvancedOperations.java` | Implements advanced mathematical operations. |
 | `TrigonometricOperations.java` | Implements trigonometric functions. |
+| `CalculationHistory.java` | Create a history for previous operations. |
 
 ---
 
@@ -212,7 +214,7 @@ Planned improvements for this project:
 - [x] Add trigonometric functions.
 - [x] Implement input validation.
 - [x] Handle mathematical exceptions.
-- [ ] Add calculation history.
+- [x] Add calculation history.
 - [x] Allow users to perform multiple calculations without restarting.
 - [ ] Implement expression parsing (e.g., `5 + 3 * 2`).
 - [ ] Develop a graphical user interface using JavaFX.
